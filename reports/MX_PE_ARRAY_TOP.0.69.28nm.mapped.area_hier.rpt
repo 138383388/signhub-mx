@@ -1,0 +1,210 @@
+ 
+****************************************
+Report : area
+Design : MX_PE_ARRAY_TOP
+Version: O-2018.06-SP1
+Date   : Fri Nov 27 01:04:54 2026
+****************************************
+
+Library(s) Used:
+
+    tcbn28hpcplusbwp40p140tt1v25c_ccs (File: /home/design/tvlsi/TSMC_tech/tcbn28hpcplusbwp40p140tt1v25c_ccs.db)
+
+Number of ports:                        40009
+Number of nets:                        211494
+Number of cells:                       165325
+Number of combinational cells:         162167
+Number of sequential cells:              2991
+Number of macros/black boxes:               0
+Number of buf/inv:                      15213
+Number of references:                       6
+
+Combinational area:             107704.548382
+Buf/Inv area:                     3948.588059
+Noncombinational area:            8704.332019
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                116408.880401
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area             Local cell area
+                                  --------------------  ------------------------------ 
+Hierarchical cell                 Absolute     Percent  Combi-       Noncombi-  Black-
+                                  Total        Total    national     national   boxes   Design
+--------------------------------  -----------  -------  -----------  ---------  ------  ---------------------------------------------
+MX_PE_ARRAY_TOP                   116408.8804    100.0       1.6380   788.2560  0.0000  MX_PE_ARRAY_TOP
+u_activation_decoder32              1044.5400      0.9       0.0000     0.0000  0.0000  activation_decoder32_N32_SUB_N8_NUM_SUBGROUP4
+u_activation_decoder32/GEN_DECODER[0].u_activation_decoder    262.5840     0.2     98.0280  164.5560 0.0000 activation_decoder_N8_3
+u_activation_decoder32/GEN_DECODER[1].u_activation_decoder    260.8200     0.2     98.5320  162.2880 0.0000 activation_decoder_N8_2
+u_activation_decoder32/GEN_DECODER[2].u_activation_decoder    260.8200     0.2     98.5320  162.2880 0.0000 activation_decoder_N8_1
+u_activation_decoder32/GEN_DECODER[3].u_activation_decoder    260.3160     0.2     98.0280  162.2880 0.0000 activation_decoder_N8_0
+u_array_encoder                    11390.4000      9.8   10109.8620  1280.5380  0.0000  encoder_1122_N32_IN_W18_OUT_W4_SCALE_W8
+u_pe_33                           103184.0464     88.6    2378.8800     0.0000  0.0000  PE_33_N32_NUM_PE32_SUB_N8_NUM_SUBGROUP4
+u_pe_33/GEN_PE_TILE[0].u_pe_tile2222   3155.9220     2.7    189.1260    0.0000  0.0000  PE_tile2222_N32_31
+u_pe_33/GEN_PE_TILE[0].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    741.5100     0.6    692.6220   48.8880 0.0000 PE_tlie1111_N8_127
+u_pe_33/GEN_PE_TILE[0].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    741.2580     0.6    692.6220   48.6360 0.0000 PE_tlie1111_N8_126
+u_pe_33/GEN_PE_TILE[0].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    741.5100     0.6    692.6220   48.8880 0.0000 PE_tlie1111_N8_125
+u_pe_33/GEN_PE_TILE[0].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    742.5180     0.6    693.1260   49.3920 0.0000 PE_tlie1111_N8_124
+u_pe_33/GEN_PE_TILE[10].u_pe_tile2222   3149.6220     2.7    192.6540    0.0000 0.0000  PE_tile2222_N32_21
+u_pe_33/GEN_PE_TILE[10].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_87
+u_pe_33/GEN_PE_TILE[10].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_86
+u_pe_33/GEN_PE_TILE[10].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_85
+u_pe_33/GEN_PE_TILE[10].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_84
+u_pe_33/GEN_PE_TILE[11].u_pe_tile2222   3147.8580     2.7    190.6380    0.0000 0.0000  PE_tile2222_N32_20
+u_pe_33/GEN_PE_TILE[11].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_83
+u_pe_33/GEN_PE_TILE[11].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_82
+u_pe_33/GEN_PE_TILE[11].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_81
+u_pe_33/GEN_PE_TILE[11].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.7460     0.6    692.6220   47.1240 0.0000 PE_tlie1111_N8_80
+u_pe_33/GEN_PE_TILE[12].u_pe_tile2222   3147.1020     2.7    190.6380    0.0000 0.0000  PE_tile2222_N32_19
+u_pe_33/GEN_PE_TILE[12].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_79
+u_pe_33/GEN_PE_TILE[12].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_78
+u_pe_33/GEN_PE_TILE[12].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_77
+u_pe_33/GEN_PE_TILE[12].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_76
+u_pe_33/GEN_PE_TILE[13].u_pe_tile2222   3152.3940     2.7    194.4180    0.0000 0.0000  PE_tile2222_N32_18
+u_pe_33/GEN_PE_TILE[13].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_75
+u_pe_33/GEN_PE_TILE[13].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_74
+u_pe_33/GEN_PE_TILE[13].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_73
+u_pe_33/GEN_PE_TILE[13].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    740.2500     0.6    693.1260   47.1240 0.0000 PE_tlie1111_N8_72
+u_pe_33/GEN_PE_TILE[14].u_pe_tile2222   3151.2600     2.7    194.2920    0.0000 0.0000  PE_tile2222_N32_17
+u_pe_33/GEN_PE_TILE[14].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_71
+u_pe_33/GEN_PE_TILE[14].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_70
+u_pe_33/GEN_PE_TILE[14].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_69
+u_pe_33/GEN_PE_TILE[14].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_68
+u_pe_33/GEN_PE_TILE[15].u_pe_tile2222   3149.1180     2.7    191.8980    0.0000 0.0000  PE_tile2222_N32_16
+u_pe_33/GEN_PE_TILE[15].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_67
+u_pe_33/GEN_PE_TILE[15].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_66
+u_pe_33/GEN_PE_TILE[15].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_65
+u_pe_33/GEN_PE_TILE[15].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.7460     0.6    692.6220   47.1240 0.0000 PE_tlie1111_N8_64
+u_pe_33/GEN_PE_TILE[16].u_pe_tile2222   3158.9460     2.7    200.5920    0.0000 0.0000  PE_tile2222_N32_15
+u_pe_33/GEN_PE_TILE[16].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_63
+u_pe_33/GEN_PE_TILE[16].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_62
+u_pe_33/GEN_PE_TILE[16].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.6200     0.6    693.0000   46.6200 0.0000 PE_tlie1111_N8_61
+u_pe_33/GEN_PE_TILE[16].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    740.2500     0.6    692.6220   47.6280 0.0000 PE_tlie1111_N8_60
+u_pe_33/GEN_PE_TILE[17].u_pe_tile2222   3151.7640     2.7    193.6620    0.0000 0.0000  PE_tile2222_N32_14
+u_pe_33/GEN_PE_TILE[17].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_59
+u_pe_33/GEN_PE_TILE[17].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_58
+u_pe_33/GEN_PE_TILE[17].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_57
+u_pe_33/GEN_PE_TILE[17].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    740.3760     0.6    693.0000   47.3760 0.0000 PE_tlie1111_N8_56
+u_pe_33/GEN_PE_TILE[18].u_pe_tile2222   3146.7240     2.7    189.2520    0.0000 0.0000  PE_tile2222_N32_13
+u_pe_33/GEN_PE_TILE[18].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_55
+u_pe_33/GEN_PE_TILE[18].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_54
+u_pe_33/GEN_PE_TILE[18].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_53
+u_pe_33/GEN_PE_TILE[18].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.7460     0.6    692.6220   47.1240 0.0000 PE_tlie1111_N8_52
+u_pe_33/GEN_PE_TILE[19].u_pe_tile2222   3150.6300     2.7    193.4100    0.0000 0.0000  PE_tile2222_N32_12
+u_pe_33/GEN_PE_TILE[19].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_51
+u_pe_33/GEN_PE_TILE[19].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_50
+u_pe_33/GEN_PE_TILE[19].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_49
+u_pe_33/GEN_PE_TILE[19].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_48
+u_pe_33/GEN_PE_TILE[1].u_pe_tile2222   3150.3780     2.7    192.4020    0.0000  0.0000  PE_tile2222_N32_30
+u_pe_33/GEN_PE_TILE[1].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_123
+u_pe_33/GEN_PE_TILE[1].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_122
+u_pe_33/GEN_PE_TILE[1].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_121
+u_pe_33/GEN_PE_TILE[1].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.9980     0.6    692.6220   47.3760 0.0000 PE_tlie1111_N8_120
+u_pe_33/GEN_PE_TILE[20].u_pe_tile2222   3151.8900     2.7    193.2840    0.0000 0.0000  PE_tile2222_N32_11
+u_pe_33/GEN_PE_TILE[20].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_47
+u_pe_33/GEN_PE_TILE[20].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_46
+u_pe_33/GEN_PE_TILE[20].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.3680     0.6    692.6220   46.7460 0.0000 PE_tlie1111_N8_45
+u_pe_33/GEN_PE_TILE[20].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    740.5020     0.6    693.1260   47.3760 0.0000 PE_tlie1111_N8_44
+u_pe_33/GEN_PE_TILE[21].u_pe_tile2222   3146.7240     2.7    190.2600    0.0000 0.0000  PE_tile2222_N32_10
+u_pe_33/GEN_PE_TILE[21].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_43
+u_pe_33/GEN_PE_TILE[21].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_42
+u_pe_33/GEN_PE_TILE[21].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_41
+u_pe_33/GEN_PE_TILE[21].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_40
+u_pe_33/GEN_PE_TILE[22].u_pe_tile2222   3152.1420     2.7    193.6620    0.0000 0.0000  PE_tile2222_N32_9
+u_pe_33/GEN_PE_TILE[22].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_39
+u_pe_33/GEN_PE_TILE[22].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_38
+u_pe_33/GEN_PE_TILE[22].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_37
+u_pe_33/GEN_PE_TILE[22].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    740.5020     0.6    692.6220   47.8800 0.0000 PE_tlie1111_N8_36
+u_pe_33/GEN_PE_TILE[23].u_pe_tile2222   3148.9920     2.7    192.7800    0.0000 0.0000  PE_tile2222_N32_8
+u_pe_33/GEN_PE_TILE[23].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_35
+u_pe_33/GEN_PE_TILE[23].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_34
+u_pe_33/GEN_PE_TILE[23].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_33
+u_pe_33/GEN_PE_TILE[23].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_32
+u_pe_33/GEN_PE_TILE[24].u_pe_tile2222   3149.3700     2.7    192.9060    0.0000 0.0000  PE_tile2222_N32_7
+u_pe_33/GEN_PE_TILE[24].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_31
+u_pe_33/GEN_PE_TILE[24].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_30
+u_pe_33/GEN_PE_TILE[24].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_29
+u_pe_33/GEN_PE_TILE[24].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_28
+u_pe_33/GEN_PE_TILE[25].u_pe_tile2222   3153.9060     2.7    195.1740    0.0000 0.0000  PE_tile2222_N32_6
+u_pe_33/GEN_PE_TILE[25].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_27
+u_pe_33/GEN_PE_TILE[25].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.7460     0.6    692.6220   47.1240 0.0000 PE_tlie1111_N8_26
+u_pe_33/GEN_PE_TILE[25].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_25
+u_pe_33/GEN_PE_TILE[25].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    740.5020     0.6    692.6220   47.8800 0.0000 PE_tlie1111_N8_24
+u_pe_33/GEN_PE_TILE[26].u_pe_tile2222   3146.5980     2.7    190.3860    0.0000 0.0000  PE_tile2222_N32_5
+u_pe_33/GEN_PE_TILE[26].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_23
+u_pe_33/GEN_PE_TILE[26].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_22
+u_pe_33/GEN_PE_TILE[26].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_21
+u_pe_33/GEN_PE_TILE[26].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_20
+u_pe_33/GEN_PE_TILE[27].u_pe_tile2222   3148.3620     2.7    190.6380    0.0000 0.0000  PE_tile2222_N32_4
+u_pe_33/GEN_PE_TILE[27].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_19
+u_pe_33/GEN_PE_TILE[27].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_18
+u_pe_33/GEN_PE_TILE[27].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_17
+u_pe_33/GEN_PE_TILE[27].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.7460     0.6    692.6220   47.1240 0.0000 PE_tlie1111_N8_16
+u_pe_33/GEN_PE_TILE[28].u_pe_tile2222   3149.8740     2.7    192.2760    0.0000 0.0000  PE_tile2222_N32_3
+u_pe_33/GEN_PE_TILE[28].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.6200     0.6    693.0000   46.6200 0.0000 PE_tlie1111_N8_15
+u_pe_33/GEN_PE_TILE[28].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_14
+u_pe_33/GEN_PE_TILE[28].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_13
+u_pe_33/GEN_PE_TILE[28].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.7460     0.6    692.6220   47.1240 0.0000 PE_tlie1111_N8_12
+u_pe_33/GEN_PE_TILE[29].u_pe_tile2222   3151.6380     2.7    194.9220    0.0000 0.0000  PE_tile2222_N32_2
+u_pe_33/GEN_PE_TILE[29].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_11
+u_pe_33/GEN_PE_TILE[29].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_10
+u_pe_33/GEN_PE_TILE[29].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_9
+u_pe_33/GEN_PE_TILE[29].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_8
+u_pe_33/GEN_PE_TILE[2].u_pe_tile2222   3152.7720     2.7    194.7960    0.0000  0.0000  PE_tile2222_N32_29
+u_pe_33/GEN_PE_TILE[2].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_119
+u_pe_33/GEN_PE_TILE[2].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_118
+u_pe_33/GEN_PE_TILE[2].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_117
+u_pe_33/GEN_PE_TILE[2].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    740.2500     0.6    692.6220   47.6280 0.0000 PE_tlie1111_N8_116
+u_pe_33/GEN_PE_TILE[30].u_pe_tile2222   3151.2600     2.7    194.2920    0.0000 0.0000  PE_tile2222_N32_1
+u_pe_33/GEN_PE_TILE[30].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_7
+u_pe_33/GEN_PE_TILE[30].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_6
+u_pe_33/GEN_PE_TILE[30].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_5
+u_pe_33/GEN_PE_TILE[30].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_4
+u_pe_33/GEN_PE_TILE[31].u_pe_tile2222   3147.7320     2.7    190.7640    0.0000 0.0000  PE_tile2222_N32_0
+u_pe_33/GEN_PE_TILE[31].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_3
+u_pe_33/GEN_PE_TILE[31].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_2
+u_pe_33/GEN_PE_TILE[31].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_1
+u_pe_33/GEN_PE_TILE[31].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_0
+u_pe_33/GEN_PE_TILE[3].u_pe_tile2222   3149.6220     2.7    192.4020    0.0000  0.0000  PE_tile2222_N32_28
+u_pe_33/GEN_PE_TILE[3].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_115
+u_pe_33/GEN_PE_TILE[3].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_114
+u_pe_33/GEN_PE_TILE[3].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_113
+u_pe_33/GEN_PE_TILE[3].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.7460     0.6    692.6220   47.1240 0.0000 PE_tlie1111_N8_112
+u_pe_33/GEN_PE_TILE[4].u_pe_tile2222   3144.7080     2.7    188.2440    0.0000  0.0000  PE_tile2222_N32_27
+u_pe_33/GEN_PE_TILE[4].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_111
+u_pe_33/GEN_PE_TILE[4].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_110
+u_pe_33/GEN_PE_TILE[4].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_109
+u_pe_33/GEN_PE_TILE[4].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_108
+u_pe_33/GEN_PE_TILE[5].u_pe_tile2222   3149.4960     2.7    192.7800    0.0000  0.0000  PE_tile2222_N32_26
+u_pe_33/GEN_PE_TILE[5].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_107
+u_pe_33/GEN_PE_TILE[5].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_106
+u_pe_33/GEN_PE_TILE[5].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_105
+u_pe_33/GEN_PE_TILE[5].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_104
+u_pe_33/GEN_PE_TILE[6].u_pe_tile2222   3149.2440     2.7    192.0240    0.0000  0.0000  PE_tile2222_N32_25
+u_pe_33/GEN_PE_TILE[6].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_103
+u_pe_33/GEN_PE_TILE[6].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_102
+u_pe_33/GEN_PE_TILE[6].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_101
+u_pe_33/GEN_PE_TILE[6].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_100
+u_pe_33/GEN_PE_TILE[7].u_pe_tile2222   3149.1180     2.7    192.4020    0.0000  0.0000  PE_tile2222_N32_24
+u_pe_33/GEN_PE_TILE[7].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_99
+u_pe_33/GEN_PE_TILE[7].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_98
+u_pe_33/GEN_PE_TILE[7].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_97
+u_pe_33/GEN_PE_TILE[7].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_96
+u_pe_33/GEN_PE_TILE[8].u_pe_tile2222   3150.3780     2.7    193.9140    0.0000  0.0000  PE_tile2222_N32_23
+u_pe_33/GEN_PE_TILE[8].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_95
+u_pe_33/GEN_PE_TILE[8].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_94
+u_pe_33/GEN_PE_TILE[8].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_93
+u_pe_33/GEN_PE_TILE[8].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_92
+u_pe_33/GEN_PE_TILE[9].u_pe_tile2222   3149.6220     2.7    191.8980    0.0000  0.0000  PE_tile2222_N32_22
+u_pe_33/GEN_PE_TILE[9].u_pe_tile2222/GEN_SUBGROUP_PE[0].u_pe_subgroup    739.4940     0.6    692.6220   46.8720 0.0000 PE_tlie1111_N8_91
+u_pe_33/GEN_PE_TILE[9].u_pe_tile2222/GEN_SUBGROUP_PE[1].u_pe_subgroup    738.9900     0.6    692.6220   46.3680 0.0000 PE_tlie1111_N8_90
+u_pe_33/GEN_PE_TILE[9].u_pe_tile2222/GEN_SUBGROUP_PE[2].u_pe_subgroup    739.2420     0.6    692.6220   46.6200 0.0000 PE_tlie1111_N8_89
+u_pe_33/GEN_PE_TILE[9].u_pe_tile2222/GEN_SUBGROUP_PE[3].u_pe_subgroup    739.9980     0.6    692.6220   47.3760 0.0000 PE_tlie1111_N8_88
+--------------------------------  -----------  -------  -----------  ---------  ------  ---------------------------------------------
+Total                                                   107704.5484  8704.3320  0.0000
+
+1

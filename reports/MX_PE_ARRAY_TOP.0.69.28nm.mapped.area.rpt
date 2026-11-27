@@ -1,0 +1,30 @@
+ 
+****************************************
+Report : area
+Design : MX_PE_ARRAY_TOP
+Version: O-2018.06-SP1
+Date   : Fri Nov 27 01:04:45 2026
+****************************************
+
+Library(s) Used:
+
+    tcbn28hpcplusbwp40p140tt1v25c_ccs (File: /home/design/tvlsi/TSMC_tech/tcbn28hpcplusbwp40p140tt1v25c_ccs.db)
+
+Number of ports:                        40009
+Number of nets:                        211494
+Number of cells:                       165325
+Number of combinational cells:         162167
+Number of sequential cells:              2991
+Number of macros/black boxes:               0
+Number of buf/inv:                      15213
+Number of references:                       6
+
+Combinational area:             107704.548382
+Buf/Inv area:                     3948.588059
+Noncombinational area:            8704.332019
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (Wire load has zero net area)
+
+Total cell area:                116408.880401
+Total area:                 undefined
+1

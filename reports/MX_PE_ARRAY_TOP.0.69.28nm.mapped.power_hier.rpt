@@ -1,0 +1,373 @@
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : MX_PE_ARRAY_TOP
+Version: O-2018.06-SP1
+Date   : Fri Nov 27 01:04:56 2026
+****************************************
+
+
+Library(s) Used:
+
+    tcbn28hpcplusbwp40p140tt1v25c_ccs (File: /home/design/tvlsi/TSMC_tech/tcbn28hpcplusbwp40p140tt1v25c_ccs.db)
+
+
+Operating Conditions: tt1v25c   Library: tcbn28hpcplusbwp40p140tt1v25c_ccs
+Wire Load Model Mode: segmented
+
+Design        Wire Load Model            Library
+------------------------------------------------
+MX_PE_ARRAY_TOP        ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+activation_decoder32_N32_SUB_N8_NUM_SUBGROUP4 ZeroWireload tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_33_N32_NUM_PE32_SUB_N8_NUM_SUBGROUP4 ZeroWireload tcbn28hpcplusbwp40p140tt1v25c_ccs
+encoder_1122_N32_IN_W18_OUT_W4_SCALE_W8 ZeroWireload tcbn28hpcplusbwp40p140tt1v25c_ccs
+activation_decoder_N8_3 ZeroWireload     tcbn28hpcplusbwp40p140tt1v25c_ccs
+activation_decoder_N8_2 ZeroWireload     tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_31     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_30     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_127     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_123     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_0      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_1      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_2      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_3      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_4      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_5      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_6      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_7      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_8      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_9      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_10     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_11     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_12     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_13     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_14     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_15     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_16     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_17     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_18     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_19     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_20     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_21     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_22     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_23     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_24     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_25     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_26     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_27     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_28     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tile2222_N32_29     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_0       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_1       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_2       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_3       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_4       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_5       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_6       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_7       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_8       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_9       ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_10      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_11      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_12      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_13      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_14      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_15      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_16      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_17      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_18      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_19      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_20      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_21      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_22      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_23      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_24      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_25      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_26      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_27      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_28      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_29      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_30      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_31      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_32      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_33      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_34      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_35      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_36      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_37      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_38      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_39      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_40      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_41      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_42      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_43      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_44      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_45      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_46      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_47      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_48      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_49      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_50      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_51      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_52      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_53      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_54      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_55      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_56      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_57      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_58      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_59      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_60      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_61      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_62      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_63      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_64      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_65      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_66      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_67      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_68      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_69      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_70      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_71      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_72      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_73      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_74      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_75      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_76      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_77      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_78      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_79      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_80      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_81      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_82      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_83      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_84      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_85      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_86      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_87      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_88      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_89      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_90      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_91      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_92      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_93      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_94      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_95      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_96      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_97      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_98      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_99      ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_100     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_101     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_102     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_103     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_104     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_105     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_106     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_107     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_108     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_109     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_110     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_111     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_112     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_113     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_114     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_115     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_116     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_117     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_118     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_119     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_120     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_121     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_122     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_124     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_125     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+PE_tlie1111_N8_126     ZeroWireload      tcbn28hpcplusbwp40p140tt1v25c_ccs
+activation_decoder_N8_0 ZeroWireload     tcbn28hpcplusbwp40p140tt1v25c_ccs
+activation_decoder_N8_1 ZeroWireload     tcbn28hpcplusbwp40p140tt1v25c_ccs
+
+
+Global Operating Voltage = 1    
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+MX_PE_ARRAY_TOP                           3.979   11.753 1.17e+05   15.849 100.0
+  u_array_encoder (encoder_1122_N32_IN_W18_OUT_W4_SCALE_W8)    0.334    1.409 1.27e+04    1.756  11.1
+  u_pe_33 (PE_33_N32_NUM_PE32_SUB_N8_NUM_SUBGROUP4)    3.601    9.067 1.02e+05   12.771  80.6
+    GEN_PE_TILE[31].u_pe_tile2222 (PE_tile2222_N32_0) 9.89e-02    0.277 3.13e+03    0.379   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_0) 2.25e-02 6.69e-02  729.054 9.01e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_1) 2.24e-02 6.68e-02  729.038 8.99e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_2) 2.26e-02 6.70e-02  728.158 9.04e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_3) 2.28e-02 6.72e-02  729.864 9.08e-02   0.6
+    GEN_PE_TILE[30].u_pe_tile2222 (PE_tile2222_N32_1) 9.97e-02    0.278 3.13e+03    0.381   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_4) 2.27e-02 6.73e-02  729.104 9.07e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_5) 2.24e-02 6.71e-02  729.027 9.02e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_6) 2.26e-02 6.72e-02  728.192 9.05e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_7) 2.28e-02 6.74e-02  729.894 9.09e-02   0.6
+    GEN_PE_TILE[29].u_pe_tile2222 (PE_tile2222_N32_2)    0.101    0.278 3.13e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_8) 2.25e-02 6.71e-02  729.056 9.03e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_9) 2.23e-02 6.70e-02  729.040 9.00e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_10) 2.29e-02 6.76e-02  728.406 9.11e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_11) 2.27e-02 6.72e-02  729.081 9.06e-02   0.6
+    GEN_PE_TILE[28].u_pe_tile2222 (PE_tile2222_N32_3)    0.101    0.278 3.13e+03    0.383   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_12) 2.27e-02 6.75e-02  730.710 9.10e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_13) 2.24e-02 6.72e-02  728.977 9.03e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_14) 2.27e-02 6.73e-02  728.178 9.07e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_15) 2.32e-02 6.72e-02  729.587 9.11e-02   0.6
+    GEN_PE_TILE[27].u_pe_tile2222 (PE_tile2222_N32_4)    0.100    0.278 3.13e+03    0.381   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_16) 2.26e-02 6.74e-02  730.718 9.08e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_17) 2.25e-02 6.73e-02  729.091 9.05e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_18) 2.27e-02 6.72e-02  729.041 9.06e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_19) 2.26e-02 6.71e-02  729.811 9.04e-02   0.6
+    GEN_PE_TILE[26].u_pe_tile2222 (PE_tile2222_N32_5) 9.92e-02    0.278 3.12e+03    0.381   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_20) 2.28e-02 6.77e-02  729.172 9.12e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_21) 2.24e-02 6.71e-02  728.428 9.02e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_22) 2.27e-02 6.73e-02  728.266 9.07e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_23) 2.27e-02 6.74e-02  728.364 9.08e-02   0.6
+    GEN_PE_TILE[25].u_pe_tile2222 (PE_tile2222_N32_6)    0.101    0.279 3.14e+03    0.383   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_24) 2.28e-02 6.78e-02  733.063 9.13e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_25) 2.23e-02 6.69e-02  729.087 9.00e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_26) 2.27e-02 6.74e-02  730.559 9.08e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_27) 2.27e-02 6.72e-02  729.066 9.07e-02   0.6
+    GEN_PE_TILE[24].u_pe_tile2222 (PE_tile2222_N32_7) 9.95e-02    0.277 3.13e+03    0.380   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_28) 2.29e-02 6.73e-02  728.492 9.09e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_29) 2.24e-02 6.69e-02  728.977 9.01e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_30) 2.26e-02 6.70e-02  728.189 9.03e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_31) 2.28e-02 6.71e-02  729.098 9.06e-02   0.6
+    GEN_PE_TILE[23].u_pe_tile2222 (PE_tile2222_N32_8)    0.101    0.278 3.12e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_32) 2.28e-02 6.75e-02  729.173 9.11e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_33) 2.26e-02 6.73e-02  728.404 9.07e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_34) 2.26e-02 6.72e-02  728.456 9.05e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_35) 2.28e-02 6.73e-02  728.431 9.08e-02   0.6
+    GEN_PE_TILE[22].u_pe_tile2222 (PE_tile2222_N32_9)    0.101    0.278 3.14e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_36) 2.28e-02 6.78e-02  733.080 9.13e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_37) 2.23e-02 6.69e-02  728.991 8.99e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_38) 2.27e-02 6.74e-02  729.926 9.09e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_39) 2.28e-02 6.73e-02  729.161 9.08e-02   0.6
+    GEN_PE_TILE[21].u_pe_tile2222 (PE_tile2222_N32_10)    0.102    0.278 3.12e+03    0.383   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_40) 2.28e-02 6.76e-02  728.451 9.11e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_41) 2.23e-02 6.72e-02  728.984 9.02e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_42) 2.27e-02 6.74e-02  728.265 9.08e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_43) 2.26e-02 6.73e-02  729.008 9.06e-02   0.6
+    GEN_PE_TILE[20].u_pe_tile2222 (PE_tile2222_N32_11) 9.99e-02    0.278 3.13e+03    0.381   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_44) 2.33e-02 6.76e-02  731.901 9.17e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_45) 2.25e-02 6.69e-02  729.353 9.01e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_46) 2.28e-02 6.74e-02  728.978 9.08e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_47) 2.27e-02 6.73e-02  729.922 9.07e-02   0.6
+    GEN_PE_TILE[19].u_pe_tile2222 (PE_tile2222_N32_12)    0.101    0.278 3.13e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_48) 2.27e-02 6.75e-02  729.902 9.10e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_49) 2.26e-02 6.74e-02  729.077 9.07e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_50) 2.25e-02 6.72e-02  728.092 9.05e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_51) 2.27e-02 6.73e-02  729.862 9.07e-02   0.6
+    GEN_PE_TILE[18].u_pe_tile2222 (PE_tile2222_N32_13) 9.97e-02    0.277 3.12e+03    0.380   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_52) 2.26e-02 6.74e-02  730.631 9.07e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_53) 2.24e-02 6.72e-02  729.071 9.03e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_54) 2.25e-02 6.71e-02  728.112 9.03e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_55) 2.26e-02 6.72e-02  729.787 9.06e-02   0.6
+    GEN_PE_TILE[17].u_pe_tile2222 (PE_tile2222_N32_14)    0.102    0.278 3.13e+03    0.383   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_56) 2.33e-02 6.74e-02  731.908 9.14e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_57) 2.27e-02 6.74e-02  729.171 9.09e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_58) 2.26e-02 6.71e-02  729.002 9.04e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_59) 2.28e-02 6.72e-02  729.197 9.07e-02   0.6
+    GEN_PE_TILE[16].u_pe_tile2222 (PE_tile2222_N32_15)    0.103    0.279 3.15e+03    0.386   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_60) 2.27e-02 6.77e-02  732.258 9.11e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_61) 2.30e-02 6.73e-02  729.531 9.10e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_62) 2.29e-02 6.76e-02  729.015 9.12e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_63) 2.27e-02 6.73e-02  729.136 9.08e-02   0.6
+    GEN_PE_TILE[15].u_pe_tile2222 (PE_tile2222_N32_16) 9.91e-02    0.278 3.13e+03    0.380   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_64) 2.27e-02 6.74e-02  730.702 9.07e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_65) 2.25e-02 6.73e-02  729.094 9.05e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_66) 2.26e-02 6.72e-02  728.266 9.05e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_67) 2.26e-02 6.72e-02  729.074 9.05e-02   0.6
+    GEN_PE_TILE[14].u_pe_tile2222 (PE_tile2222_N32_17)    0.101    0.279 3.13e+03    0.384   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_68) 2.28e-02 6.78e-02  729.966 9.12e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_69) 2.24e-02 6.75e-02  729.005 9.06e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_70) 2.25e-02 6.73e-02  728.194 9.06e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_71) 2.27e-02 6.76e-02  729.123 9.10e-02   0.6
+    GEN_PE_TILE[13].u_pe_tile2222 (PE_tile2222_N32_18)    0.101    0.279 3.13e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_72) 2.34e-02 6.77e-02  731.270 9.18e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_73) 2.25e-02 6.72e-02  729.085 9.05e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_74) 2.27e-02 6.73e-02  728.149 9.07e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_75) 2.28e-02 6.74e-02  729.957 9.10e-02   0.6
+    GEN_PE_TILE[12].u_pe_tile2222 (PE_tile2222_N32_19) 9.99e-02    0.278 3.12e+03    0.381   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_76) 2.29e-02 6.74e-02  728.405 9.10e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_77) 2.25e-02 6.71e-02  729.092 9.04e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_78) 2.30e-02 6.75e-02  728.312 9.12e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_79) 2.28e-02 6.72e-02  729.118 9.08e-02   0.6
+    GEN_PE_TILE[11].u_pe_tile2222 (PE_tile2222_N32_20)    0.100    0.278 3.13e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_80) 2.28e-02 6.76e-02  730.696 9.11e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_81) 2.24e-02 6.71e-02  729.070 9.02e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_82) 2.27e-02 6.74e-02  728.271 9.08e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_83) 2.27e-02 6.73e-02  729.128 9.07e-02   0.6
+    GEN_PE_TILE[10].u_pe_tile2222 (PE_tile2222_N32_21) 9.91e-02    0.278 3.13e+03    0.380   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_84) 2.29e-02 6.76e-02  730.036 9.12e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_85) 2.24e-02 6.71e-02  729.055 9.03e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_86) 2.27e-02 6.73e-02  728.199 9.07e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_87) 2.26e-02 6.72e-02  729.049 9.06e-02   0.6
+    GEN_PE_TILE[9].u_pe_tile2222 (PE_tile2222_N32_22)    0.100    0.278 3.13e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_88) 2.26e-02 6.74e-02  731.443 9.07e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_89) 2.26e-02 6.73e-02  729.074 9.06e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_90) 2.27e-02 6.74e-02  728.249 9.08e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_91) 2.26e-02 6.71e-02  729.878 9.04e-02   0.6
+    GEN_PE_TILE[8].u_pe_tile2222 (PE_tile2222_N32_23)    0.103    0.279 3.13e+03    0.385   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_92) 2.27e-02 6.76e-02  729.931 9.10e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_93) 2.24e-02 6.73e-02  728.340 9.04e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_94) 2.27e-02 6.75e-02  728.216 9.10e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_95) 2.27e-02 6.75e-02  728.349 9.09e-02   0.6
+    GEN_PE_TILE[7].u_pe_tile2222 (PE_tile2222_N32_24)    0.101    0.278 3.13e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_96) 2.28e-02 6.77e-02  729.980 9.12e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_97) 2.23e-02 6.71e-02  728.274 9.02e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_98) 2.26e-02 6.74e-02  729.066 9.07e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_99) 2.27e-02 6.73e-02  728.356 9.07e-02   0.6
+    GEN_PE_TILE[6].u_pe_tile2222 (PE_tile2222_N32_25)    0.100    0.278 3.13e+03    0.381   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_100) 2.27e-02 6.74e-02  729.880 9.08e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_101) 2.24e-02 6.70e-02  729.096 9.01e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_102) 2.26e-02 6.72e-02  728.259 9.05e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_103) 2.28e-02 6.75e-02  729.877 9.10e-02   0.6
+    GEN_PE_TILE[5].u_pe_tile2222 (PE_tile2222_N32_26) 9.91e-02    0.278 3.13e+03    0.380   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_104) 2.26e-02 6.73e-02  729.885 9.06e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_105) 2.25e-02 6.72e-02  729.174 9.04e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_106) 2.27e-02 6.74e-02  728.128 9.08e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_107) 2.26e-02 6.73e-02  728.332 9.06e-02   0.6
+    GEN_PE_TILE[4].u_pe_tile2222 (PE_tile2222_N32_27) 9.99e-02    0.277 3.12e+03    0.380   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_108) 2.26e-02 6.72e-02  728.306 9.05e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_109) 2.24e-02 6.72e-02  729.045 9.03e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_110) 2.25e-02 6.71e-02  728.196 9.04e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_111) 2.27e-02 6.73e-02  729.152 9.06e-02   0.6
+    GEN_PE_TILE[3].u_pe_tile2222 (PE_tile2222_N32_28)    0.101    0.278 3.13e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_112) 2.29e-02 6.77e-02  730.765 9.13e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_113) 2.26e-02 6.74e-02  729.162 9.07e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_114) 2.27e-02 6.74e-02  728.194 9.08e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_115) 2.25e-02 6.71e-02  728.968 9.04e-02   0.6
+    GEN_PE_TILE[2].u_pe_tile2222 (PE_tile2222_N32_29)    0.101    0.279 3.14e+03    0.382   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_116) 2.28e-02 6.77e-02  732.268 9.12e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_117) 2.24e-02 6.72e-02  729.010 9.03e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_118) 2.27e-02 6.74e-02  728.944 9.08e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_119) 2.27e-02 6.72e-02  729.099 9.06e-02   0.6
+    GEN_PE_TILE[1].u_pe_tile2222 (PE_tile2222_N32_30) 9.90e-02    0.278 3.13e+03    0.380   2.4
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_120) 2.26e-02 6.74e-02  731.549 9.07e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_121) 2.24e-02 6.71e-02  729.002 9.02e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_122) 2.26e-02 6.73e-02  729.602 9.06e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_123) 2.28e-02 6.73e-02  729.108 9.09e-02   0.6
+    GEN_PE_TILE[0].u_pe_tile2222 (PE_tile2222_N32_31)    0.102    0.287 3.13e+03    0.393   2.5
+      GEN_SUBGROUP_PE[3].u_pe_subgroup (PE_tlie1111_N8_124) 2.32e-02 6.98e-02  733.418 9.38e-02   0.6
+      GEN_SUBGROUP_PE[2].u_pe_subgroup (PE_tlie1111_N8_125) 2.24e-02 6.93e-02  731.273 9.24e-02   0.6
+      GEN_SUBGROUP_PE[1].u_pe_subgroup (PE_tlie1111_N8_126) 2.27e-02 6.97e-02  730.410 9.31e-02   0.6
+      GEN_SUBGROUP_PE[0].u_pe_subgroup (PE_tlie1111_N8_127) 2.27e-02 6.96e-02  731.333 9.30e-02   0.6
+  u_activation_decoder32 (activation_decoder32_N32_SUB_N8_NUM_SUBGROUP4) 3.43e-02    0.614 1.06e+03    0.649   4.1
+    GEN_DECODER[3].u_activation_decoder (activation_decoder_N8_0) 8.17e-03    0.153  264.991    0.161   1.0
+    GEN_DECODER[2].u_activation_decoder (activation_decoder_N8_1) 8.91e-03    0.153  265.408    0.162   1.0
+    GEN_DECODER[1].u_activation_decoder (activation_decoder_N8_2) 9.08e-03    0.153  265.470    0.162   1.0
+    GEN_DECODER[0].u_activation_decoder (activation_decoder_N8_3) 8.16e-03    0.155  267.372    0.164   1.0
+1
