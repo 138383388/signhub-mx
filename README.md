@@ -1,6 +1,6 @@
 # signhub-mx
 
-SystemVerilog RTL for a HUB-MXFP4 (Microscaling, MX) activation compression / decoding / MAC-array datapath, together with a Synopsys Design Compiler hierarchical synthesis script and the resulting TSMC 28 nm synthesis reports.
+SystemVerilog RTL for a HUB-MXFP4 (Microscaling, MX) activation compression / decoding / MAC-array datapath, together with a Synopsys Design Compiler hierarchical synthesis script, the resulting TSMC 28 nm synthesis reports, and the Python experiment code used for the software-side quantization / ablation studies.
 
 Datapath (top level `MX_PE_ARRAY_TOP`):
 
@@ -12,25 +12,49 @@ activations (SRAM, 4bit x 32) → activation_decoder32 → PE_33 (32 x PE_tile22
 
 ```
 signhub-mx/
-├── rtl/                                # SystemVerilog sources
-│   ├── top.sv                          # MX_PE_ARRAY_TOP (top level)
-│   ├── decoder.sv                      # activation_decoder
-│   ├── decoder44.sv                    # activation_decoder32
-│   ├── PE_33.sv                        # PE_33
-│   ├── PE_tile1.sv                     # PE_tlie1111
-│   ├── PE_tile2.sv                     # PE_tile2222
-│   ├── encoder22.sv                    # encoder_1122
-│   └── encoder22_optimized.sv          # encoder_1122_2 (optimized variant)
-├── reports/                            # DC synthesis results (TSMC 28nm, 0.69ns)
-│   ├── MX_PE_ARRAY_TOP.0.69.28nm.mapped.timing.rpt
-│   ├── MX_PE_ARRAY_TOP.0.69.28nm.mapped.area.rpt
-│   ├── MX_PE_ARRAY_TOP.0.69.28nm.mapped.area_hier.rpt
-│   ├── MX_PE_ARRAY_TOP.0.69.28nm.mapped.power.rpt
-│   ├── MX_PE_ARRAY_TOP.0.69.28nm.mapped.power_hier.rpt
-│   ├── MX_PE_ARRAY_TOP.0.69.28nm.mapped.hierarchy.rpt
-│   └── MX_PE_ARRAY_TOP.0.69.28nm.mapped.reference_hier.rpt
-└── signhub_top_hierarchical_syn.tcl    # DC hierarchical synthesis script
+├── rtl/                                     # SystemVerilog sources
+│   ├── top.sv                               # MX_PE_ARRAY_TOP (top level)
+│   ├── decoder.sv                           # activation_decoder
+│   ├── decoder44.sv                         # activation_decoder32
+│   ├── PE_33.sv                             # PE_33
+│   ├── PE_tile1.sv                          # PE_tlie1111
+│   ├── PE_tile2.sv                          # PE_tile2222
+│   ├── encoder22.sv                         # encoder_1122
+│   └── encoder22_optimized.sv               # encoder_1122_2 (optimized variant)
+├── reports/                                 # DC synthesis reports (TSMC 28nm, 0.69ns)
+├── signhub_top_hierarchical_syn.tcl         # DC hierarchical synthesis script
+├── Activation_Sign_Distribution/            # Python experiment code
+├── Activation_Sign_Distribution_FFN_K/
+├── LLM_HUB_Weight_ThreeWay/
+├── SignHUB_Full_21_Finetuned_Ablation/
+├── SignHUB_K_Sweep_BERT_ViT_BEiT_11Methods/
+├── SignHUB_MX_LLM_Benchmark/
+├── SignHUB_MX_TVLSI_Revision_M2XFP_FullModes_20261114/
+├── SignHUB_MX_ablation_benchmark/
+├── Transformer_MAC_Share/
+├── Weight_Scale_Ablation/
+└── Weight_Sign_Distribution/
 ```
+
+## Python experiment code
+
+Each top-level project folder contains the Python sources of one experiment. The `SignHUB_*` benchmark projects share an evolving `mxfp4_benchmark` package; each folder is the snapshot that produced the corresponding round of results, so the copies are intentionally kept separate.
+
+| Folder | Contents |
+|---|---|
+| `Activation_Sign_Distribution/` | Activation same-sign statistics in 8-element groups, per operator / layer |
+| `Activation_Sign_Distribution_FFN_K/` | FFN activation sign statistics for different group sizes `K` |
+| `LLM_HUB_Weight_ThreeWay/` | Three-way HUB weight statistics for LLM checkpoints |
+| `SignHUB_Full_21_Finetuned_Ablation/` | 21 fine-tuned encoder models, full ablation |
+| `SignHUB_K_Sweep_BERT_ViT_BEiT_11Methods/` | Group-size `K` sweep on BERT / ViT / BEiT with 11 quantization methods |
+| `SignHUB_MX_LLM_Benchmark/` | LLM weight-quantization benchmark (Qwen2.5-7B, Mistral-7B, GPT-J): PPL + downstream tasks |
+| `SignHUB_MX_TVLSI_Revision_M2XFP_FullModes_20261114/` | Revision experiments: SignHUB full modes, 16-scheme matrix |
+| `SignHUB_MX_ablation_benchmark/` | First-round ablation: GLUE + CIFAR-10, 11 schemes + fp32 |
+| `Transformer_MAC_Share/` | Dense Transformer encoder MAC counting (FFN Linear 2 and P@V) |
+| `Weight_Scale_Ablation/` | Weight-scale-only ablation (W4A16 / BF16) |
+| `Weight_Sign_Distribution/` | Weight same-sign statistics in 8-element groups |
+
+> Only Python source files (`.py`) are included in these folders. Experiment outputs — CSV / JSON / logs / figures / checkpoints — are intentionally not published here. Package metadata (`pyproject.toml`), requirements and YAML configs are also omitted; add the project's `src/` directory to `PYTHONPATH` (or supply your own packaging) when running the benchmark packages.
 
 ## rtl/ — RTL module descriptions
 
